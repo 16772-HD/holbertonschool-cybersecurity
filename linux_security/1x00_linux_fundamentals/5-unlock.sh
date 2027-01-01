@@ -1,1 +1,2 @@
-d91b33f0657620bea39409bc2977dd8d
+#!/bin/bash
+chattr -i "$1" && rm "$1"
